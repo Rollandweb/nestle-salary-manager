@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Salary Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="app">
+
+    <div class="calculator" id="calculator">
+
+      <!-- LEFT PANEL -->
+      <div class="panel fade-in">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <div>
+            <div style="font-weight:800;font-size:18px">Planner</div>
+          </div>
+
+          <div class="switch">
+            <span class="muted" style="font-size:13px">Tax</span>
+            <div class="toggle" id="tax-toggle">
+              <div class="knob"></div>
+            </div>
+          </div>
+        </div>
+
+        <label>Salary amount</label>
+        <input type="number" id="salary" placeholder="Enter your salary" min="0" step="0.01">
+
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+          <label style="margin:0">Spending items</label>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-ghost" id="add-spend">+ Add</button>
+            <button class="btn" id="calc" style="background:linear-gradient(90deg,var(--accent2),var(--accent1));color:white">Calculate</button>
+          </div>
+        </div>
+
+        <div class="spend-list" id="spend-list"></div>
+
+        <div style="display:flex;gap:12px;margin-top:14px;align-items:center">
+          <div class="muted" style="font-size:13px">Tip: Click the "X" button beside any spending row to delete.</div>
+        </div>
+      </div>
+
+      <!-- RIGHT PANEL -->
+      <div class="panel fade-in">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div style="font-weight:800;font-size:18px">Summary</div>
+            <div class="muted" style="font-size:13px">Results & breakdown</div>
+          </div>
+
+          <div style="text-align:right">
+            <div class="muted" style="font-size:13px">Fixed tax:</div>
+            <div id="tax-amount" class="big">₦0.00</div>
+          </div>
+        </div>
+
+        <div class="results" style="margin-top:12px">
+          <div>
+            <div class="muted">Total spendings</div>
+            <div id="total-spend" class="big">₦0.00</div>
+          </div>
+
+          <div>
+            <div class="muted">Remaining</div>
+            <div id="remaining" class="big">₦0.00</div>
+          </div>
+
+          <div class="chart-wrap">
+            <canvas id="breakdownChart" width="400" height="300"></canvas>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <div>Made by Ayoola Rolland - Salary Planner</div>
+      <div class="muted">HTML/CSS - Javascript - Chart.js</div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

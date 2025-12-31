@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Salary Manager & Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+
+    <div class="landing panel">
+      <div class="hero">
+        <h1>Salary Manager & Planner</h1>
+        <p>Enter your pay, add unlimited spending fields, optionally apply a fixed tax, and get a clear breakdown plus pie chart.</p>
+
+        <div class="cta">
+          <a href="calculator.html">
+            <button class="btn btn-primary">Get Started</button>
+          </a>
+          <button class="btn btn-ghost">How it works</button>
+        </div>
+
+        <p style="margin-top:14px;color:var(--muted);font-size:13px">
+          Fixed tax amount applied when <strong>Tax switch</strong> is ON. (Default: <span id="tax-display">10%</span>)
+        </p>
+      </div>
+
+      <div class="visual">
+        <div class="card-visual">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="font-weight:700">Monthly</div>
+            <div style="font-weight:700">Balance</div>
+          </div>
+
+          <div style="display:flex;gap:12px;align-items:center;margin-top:8px">
+            <div style="width:60px;height:60px;border-radius:12px;background:rgba(255,255,255,0.06); display:flex;align-items:center;justify-content:center;font-weight:700">₦</div>
+            <div style="flex:1">
+              <div style="font-size:20px;font-weight:700">0.00</div>
+              <div style="color:var(--muted);font-size:13px">Projected savings</div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:8px;align-items:center;margin-top:12px">
+            <div class="micro"></div>
+            <div style="flex:1;color:var(--muted);font-size:13px">Overview</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>Made by Ayoola Rolland - Salary Planner</div>
+      <div class="muted">HTML/CSS - Javascript - Chart.js</div>
+    </div>
+
+  </div>
+</body>
+</html>
